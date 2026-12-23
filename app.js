@@ -1,12 +1,8 @@
 import { GRADES, today, addDays, schedule, preview, retention } from './srs.js';
 
 const THEMES = [{ id: 'ma', file: 'content/ma.json' }];
-// テーマ持ち込みの送り先。Googleフォームを用意したら form に回答用URL、theme / goal に各質問の entry.xxx を入れる。
-// form が空の間は、GitHub の Issue 作成画面を開く。
-const REQUEST = {
-  form: '', theme: '', goal: '',
-  issue: 'https://github.com/akashin0730/niche-study/issues/new',
-};
+// テーマ持ち込みの仮の送り先（GitHub の Issue 作成画面）
+const REQUEST_URL = 'https://github.com/akashin0730/niche-study/issues/new';
 const KEY = 'niche-study:v1';
 const $view = document.getElementById('view');
 
@@ -277,10 +273,8 @@ function request() {
       <span class="note">資格・検定の試験対策は扱っていません。</span></div>
     <div class="field"><label for="rg"><b>どうなりたいですか</b></label>
       <textarea id="rg" maxlength="500" required placeholder="例：バーで銘柄の違いを話せるようになりたい"></textarea></div>
-    <div class="row"><button class="primary" type="submit">${REQUEST.form ? '送信画面へ進む' : 'GitHubで送る'}</button><button type="button" id="rc">文章をコピー</button></div>
-    <p class="note">${REQUEST.form
-      ? '次の画面で内容を確認して送信すると完了です。'
-      : 'GitHubのアカウントが必要です。次の画面で「Create」を押すと完了し、内容は誰でも見られる形で公開されます。個人情報は書かないでください。'}</p>
+    <div class="row"><button class="primary" type="submit">GitHubで送る</button><button type="button" id="rc">文章をコピー</button></div>
+    <p class="note">GitHubのアカウントが必要です。次の画面で「Create」を押すと完了し、内容は誰でも見られる形で公開されます。個人情報は書かないでください。</p>
     <p class="note" id="rm" role="status"></p>
   </form>`;
   const val = id => document.getElementById(id).value.trim();
@@ -289,15 +283,9 @@ function request() {
   document.getElementById('req').onsubmit = e => {
     e.preventDefault();
     if (!val('rt') || !val('rg')) { msg.textContent = '2つとも入力してください。'; return; }
-    const url = new URL(REQUEST.form || REQUEST.issue);
-    if (REQUEST.form) {
-      url.searchParams.set('usp', 'pp_url');
-      url.searchParams.set(REQUEST.theme, val('rt'));
-      url.searchParams.set(REQUEST.goal, val('rg'));
-    } else {
-      url.searchParams.set('title', `テーマ持ち込み：${val('rt')}`);
-      url.searchParams.set('body', text());
-    }
+    const url = new URL(REQUEST_URL);
+    url.searchParams.set('title', `テーマ持ち込み：${val('rt')}`);
+    url.searchParams.set('body', text());
     open(url, '_blank', 'noopener');
     msg.textContent = '送信画面を開きました。まだ送信は終わっていません。開いた画面で送信してください。';
   };
