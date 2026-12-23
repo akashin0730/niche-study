@@ -208,18 +208,23 @@
     }
   ],
   "sources": [
-    { "t": "GIP 2026年4〜6月期 日本M&A市場の最新動向", "u": "https://www.gip.co.jp/2026/10/26/insights-21/" },
-    { "t": "The社史 カカクコムの買収争奪戦（2026年）", "u": "https://the-shashi.com/tse/2371/decisions/buyout-battle-2026/" },
-    { "t": "Bloomberg カカクコムTOB価格3750円に", "u": "https://www.bloomberg.com/jp/news/articles/2026-12-09/TPRCB7KJH6V600" },
-    { "t": "EE Times Japan 三井化学が1.8兆円でJSR買収", "u": "https://eetimes.itmedia.co.jp/ee/articles/2611/10/news037.html" },
-    { "t": "さきがけ 豊田織機TOB成立、非公開化へ", "u": "https://www.sakigake.jp/news/article/20260324CO0094/" },
-    { "t": "Hedgeweek Toyota group raises offer after Elliott pressure", "u": "https://hedgeweek.com/news/toyota-group-raises-buyout-offer-for-toyota-industries-following-elliott-pressure" },
-    { "t": "JETRO 日本製鉄がUSスチールの買収を完了", "u": "https://www.jetro.go.jp/biznews/2025/06/355b114b1a1c0119.html" },
-    { "t": "The社史 牧野フライス製作所への同意なきTOB提案と撤回", "u": "https://the-shashi.com/tse/6594/decisions/makino-tob-withdrawal-2025/" },
-    { "t": "The社史 セブン&アイとクシュタール", "u": "https://the-shashi.com/tse/3382/decisions/seven-i-couche-tard-2025/" },
-    { "t": "DLA Piper TOBルール改正と大量保有報告", "u": "https://www.dlapiper.com/en-am/insights/publications/2026/01/recent-developments-on-tob-rules-and-shareholding-transparency-in-japan" },
-    { "t": "ISSO アクティビストの実数（2026年）", "u": "https://www.issoh.co.jp/column/details/10357/" },
+    { "t": "GIP 2026年4〜6月期 日本M&A市場の最新動向", "u": "https://www.gip.co.jp/2026/10/26/insights-21/", "units": ["takeprivate", "y2026"] },
+    { "t": "The社史 カカクコムの買収争奪戦（2026年）", "u": "https://the-shashi.com/tse/2371/decisions/buyout-battle-2026/", "units": ["y2026"] },
+    { "t": "Bloomberg カカクコムTOB価格3750円に", "u": "https://www.bloomberg.com/jp/news/articles/2026-12-09/TPRCB7KJH6V600", "units": ["y2026"] },
+    { "t": "EE Times Japan 三井化学が1.8兆円でJSR買収", "u": "https://eetimes.itmedia.co.jp/ee/articles/2611/10/news037.html", "units": ["pe", "y2026"] },
+    { "t": "さきがけ 豊田織機TOB成立、非公開化へ", "u": "https://www.sakigake.jp/news/article/20260324CO0094/", "units": ["landmark"] },
+    { "t": "Hedgeweek Toyota group raises offer after Elliott pressure", "u": "https://hedgeweek.com/news/toyota-group-raises-buyout-offer-for-toyota-industries-following-elliott-pressure", "units": ["activist", "landmark"] },
+    { "t": "JETRO 日本製鉄がUSスチールの買収を完了", "u": "https://www.jetro.go.jp/biznews/2025/06/355b114b1a1c0119.html", "units": ["landmark"] },
+    { "t": "The社史 牧野フライス製作所への同意なきTOB提案と撤回", "u": "https://the-shashi.com/tse/6594/decisions/makino-tob-withdrawal-2025/", "units": ["hostile"] },
+    { "t": "The社史 セブン&アイとクシュタール", "u": "https://the-shashi.com/tse/3382/decisions/seven-i-couche-tard-2025/", "units": ["hostile"] },
+    { "t": "DLA Piper TOBルール改正と大量保有報告", "u": "https://www.dlapiper.com/en-am/insights/publications/2026/01/recent-developments-on-tob-rules-and-shareholding-transparency-in-japan", "units": ["takeprivate"] },
+    { "t": "ISSO アクティビストの実数（2026年）", "u": "https://www.issoh.co.jp/column/details/10357/", "units": ["activist"] },
     { "t": "M&A Online 2025年上期M&A", "u": "https://www.excite.co.jp/news/article/maonline_2025_2q_ma_overview_20250710/" },
-    { "t": "セブン&アイとPayPayらの資本業務提携", "u": "https://news.livedoor.com/article/detail/31958809/" }
+    { "t": "セブン&アイとPayPayらの資本業務提携", "u": "https://news.livedoor.com/article/detail/31958809/", "units": ["y2026"] },
+    { "t": "経済産業省 公正なM&Aの在り方に関する指針（2019年）", "u": "https://www.meti.go.jp/shingikai/economy/fair_ma/pdf/20190628_torimatome.pdf", "units": ["players", "takeprivate"] },
+    { "t": "経済産業省 企業買収における行動指針（2023年）", "u": "https://www.meti.go.jp/shingikai/economy/kosei_baishu/pdf/20230831_1.pdf", "units": ["hostile"] },
+    { "t": "中小企業庁 中小M&Aガイドライン", "u": "https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline.html", "units": ["players", "succession"] },
+    { "t": "金融庁金融研究センター 本邦プライベート・エクイティ・マーケットの活性化に向けて", "u": "https://www.fsa.go.jp/frtc/seika/discussion/2020/DP2020-14.pdf", "units": ["pe"] },
+    { "t": "日本M&Aセンター M&A用語集", "u": "https://www.nihon-ma.co.jp/columns/glossary/", "units": ["basics"] }
   ]
 }
